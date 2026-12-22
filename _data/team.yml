@@ -279,8 +279,10 @@
     url: https://manuupadhyaya.github.io/
     profilepic: manu_upadhyaya.jpg
     position: Postdoc
-    alumni: false
+    alumni: true
+    movedto: Princeton University
     permanent: false
+    alumni_date: 2026
 
 "Holzmüller":
     firstname: David
